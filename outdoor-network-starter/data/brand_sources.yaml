@@ -1,0 +1,30 @@
+brands:
+  - Darche
+  - Oztent
+  - Evakool
+  - Oztrail
+  - Companion
+  - Coleman
+  - Camp Chef
+  - Alton Goods
+  - BlackWolf
+  - Zempire
+  - Engel
+  - myCOOLMAN
+  - Leatherman
+  - Buck Knives
+  - LEDLENSER
+  - Sea to Summit
+  - Teton Sports
+  - Quest Outdoors
+  - Outdoor Connection
+  - Flextail
+  - 23Zero
+sources:
+  retailers:
+    - name: Snowys
+      url: https://www.snowys.com.au/
+    - name: Tentworld
+      url: https://www.tentworld.com.au/
+    - name: Anaconda
+      url: https://www.anacondastores.com/

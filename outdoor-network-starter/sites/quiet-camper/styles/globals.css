@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-offwhite text-charcoal; }
+a { @apply text-deepgreen underline; }
+.container { @apply max-w-3xl mx-auto px-4; }
+h1 { @apply text-3xl font-bold mt-6; }
+h2 { @apply text-2xl font-semibold mt-6; }

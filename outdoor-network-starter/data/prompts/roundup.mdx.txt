@@ -1,0 +1,4 @@
+Create a "Best {{category}} in Australia (2025)" roundup.
+Explain selection criteria and test protocol. Provide picks ({{items}}) with brief capsules and key specs.
+Choose winners (Best Overall, Budget, Families, Lightweight, Value) using {{site_weights}}.
+Include a Buying Guide, Maintenance Tips, and a short FAQ. Add updated date {{today}}.

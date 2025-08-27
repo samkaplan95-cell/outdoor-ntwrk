@@ -1,0 +1,17 @@
+{
+  "name": "jobs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "crawl": "node crawl_products.js",
+    "rank": "node score_rank.js",
+    "draft": "node draft_content.js",
+    "qa": "node qa_gate.js",
+    "publish": "node publish_posts.js"
+  },
+  "dependencies": {
+    "yaml": "^2.5.0",
+    "node-html-parser": "^7.0.0",
+    "fs-extra": "^11.2.0"
+  }
+}

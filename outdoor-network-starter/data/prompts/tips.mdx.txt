@@ -1,0 +1,3 @@
+Write a practical Tips & Tricks article on {{topic}} for Australian campers.
+Use clear subheads, checklists, common mistakes, and quick wins.
+Link 2–3 relevant reviews by slug placeholders and add a printable checklist section.

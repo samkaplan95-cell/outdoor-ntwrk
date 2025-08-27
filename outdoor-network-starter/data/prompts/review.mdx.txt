@@ -1,0 +1,6 @@
+Write a hands-on, Australian-context review of {{product}} ({{brand}}).
+Include testing conditions ({{measured_results.testing_context}}), key specs ({{specs}}),
+measured results ({{measured_results}}), Pros/Cons, 3 alternatives ({{competitors}}),
+who it suits / who should skip, and a verdict with score /5 aligned to {{site_weights}}.
+Add a disclosure line at top using {{disclosure_snippet}}.
+If no measured results exist, mark as a preliminary overview and list planned tests.

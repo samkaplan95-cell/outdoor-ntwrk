@@ -1,0 +1,26 @@
+{
+  "quiet-camper": {
+    "overall": 0.25,
+    "value": 0.25,
+    "reliability": 0.25,
+    "support": 0.25
+  },
+  "bush-tested": {
+    "durability": 0.35,
+    "performance": 0.3,
+    "ease": 0.15,
+    "value": 0.2
+  },
+  "camp-with-kids": {
+    "space": 0.3,
+    "ease": 0.25,
+    "safety": 0.2,
+    "value": 0.25
+  },
+  "trail-lite": {
+    "weight": 0.4,
+    "pack_size": 0.25,
+    "durability": 0.2,
+    "value": 0.15
+  }
+}
